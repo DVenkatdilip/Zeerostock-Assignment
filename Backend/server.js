@@ -17,6 +17,10 @@ const inventoryData = [
   { id:5, productName:"Phone", category:"Electronics", price:20000, supplier:"MobileHub" }
 ];
 
+app.get('/', (req, res) => {
+  res.send("API is running");
+});
+
 /* ------------------ PART A: SEARCH API ------------------ */
 app.get('/search', (req, res) => {
   let { q, category, minPrice, maxPrice } = req.query;
