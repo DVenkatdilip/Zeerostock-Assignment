@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Inventory Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Inventory Search</h2>
+
+<input type="text" id="search" placeholder="Search product" />
+<select id="category">
+  <option value="">All</option>
+  <option value="Furniture">Furniture</option>
+  <option value="Electronics">Electronics</option>
+</select>
+
+<input type="number" id="minPrice" placeholder="Min Price" />
+<input type="number" id="maxPrice" placeholder="Max Price" />
+
+<button onclick="search()">Search</button>
+
+<div id="results"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
